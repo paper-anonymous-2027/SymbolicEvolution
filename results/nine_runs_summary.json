@@ -1,0 +1,779 @@
+{
+  "benchmark": {
+    "suite": "LLM-SRBench",
+    "tasks_per_run": 351,
+    "conditions": {
+      "synth": 129,
+      "transform": 111,
+      "transform_anon": 111
+    },
+    "seed": 26091320,
+    "split_seed": 42,
+    "validation_fraction": 0.2,
+    "budget": "R1-C1-L30-K1",
+    "symbolic_accuracy_mode": "offline_numeric_equivalence (llm_judge=False)",
+    "planned_denominator_rule": "missing_or_unsubmitted_counts_as_failure"
+  },
+  "runs": [
+    {
+      "run_id": "deepseek-codex-native",
+      "model": "DeepSeek V4.1 Flash",
+      "host": "Codex",
+      "configuration": "Native Agent",
+      "sa_count": 202,
+      "planned_total": 351,
+      "sa_pct": 57.55,
+      "scorable": 348,
+      "unscored_cases": 3,
+      "unscored_zero_tool_batches": 2,
+      "conditions": {
+        "synth": {
+          "sa": 32,
+          "total": 129,
+          "pct": 24.81
+        },
+        "transform": {
+          "sa": 99,
+          "total": 111,
+          "pct": 89.19
+        },
+        "transform_anon": {
+          "sa": 71,
+          "total": 111,
+          "pct": 63.96
+        }
+      },
+      "median_id_nmse": 6.79805e-14,
+      "mean_id_acc01_pct": 95.57,
+      "median_ood_nmse_synth": 6.926200000000001e-07,
+      "mean_ood_acc01_synth_pct": 84.87,
+      "counterfactual_raw_mse_sa": 200,
+      "total_model_responses": 9657,
+      "total_tool_batches": 4978
+    },
+    {
+      "run_id": "deepseek-codex-scripts",
+      "model": "DeepSeek V4.1 Flash",
+      "host": "Codex",
+      "configuration": "Scripts Only",
+      "sa_count": 251,
+      "planned_total": 351,
+      "sa_pct": 71.51,
+      "scorable": 347,
+      "unscored_cases": 4,
+      "unscored_zero_tool_batches": 2,
+      "conditions": {
+        "synth": {
+          "sa": 48,
+          "total": 129,
+          "pct": 37.21
+        },
+        "transform": {
+          "sa": 105,
+          "total": 111,
+          "pct": 94.59
+        },
+        "transform_anon": {
+          "sa": 98,
+          "total": 111,
+          "pct": 88.29
+        }
+      },
+      "median_id_nmse": 1.6584e-14,
+      "mean_id_acc01_pct": 97.64,
+      "median_ood_nmse_synth": 4.84785e-09,
+      "mean_ood_acc01_synth_pct": 88.22,
+      "counterfactual_raw_mse_sa": 256,
+      "total_model_responses": 8192,
+      "total_tool_batches": 8674
+    },
+    {
+      "run_id": "deepseek-codex-full",
+      "model": "DeepSeek V4.1 Flash",
+      "host": "Codex",
+      "configuration": "Full Skill 0.3.2",
+      "sa_count": 255,
+      "planned_total": 351,
+      "sa_pct": 72.65,
+      "scorable": 351,
+      "unscored_cases": 0,
+      "unscored_zero_tool_batches": 0,
+      "conditions": {
+        "synth": {
+          "sa": 45,
+          "total": 129,
+          "pct": 34.88
+        },
+        "transform": {
+          "sa": 105,
+          "total": 111,
+          "pct": 94.59
+        },
+        "transform_anon": {
+          "sa": 105,
+          "total": 111,
+          "pct": 94.59
+        }
+      },
+      "median_id_nmse": 1.6587e-14,
+      "mean_id_acc01_pct": 97.57,
+      "median_ood_nmse_synth": 4.31065e-09,
+      "mean_ood_acc01_synth_pct": 91.51,
+      "counterfactual_raw_mse_sa": 252,
+      "total_model_responses": 9031,
+      "total_tool_batches": 8523
+    },
+    {
+      "run_id": "deepseek-claude-code-native",
+      "model": "DeepSeek V4.1 Flash",
+      "host": "Claude Code",
+      "configuration": "Native Agent",
+      "sa_count": 208,
+      "planned_total": 351,
+      "sa_pct": 59.26,
+      "scorable": 326,
+      "unscored_cases": 25,
+      "unscored_zero_tool_batches": 24,
+      "conditions": {
+        "synth": {
+          "sa": 28,
+          "total": 129,
+          "pct": 21.71
+        },
+        "transform": {
+          "sa": 107,
+          "total": 111,
+          "pct": 96.4
+        },
+        "transform_anon": {
+          "sa": 73,
+          "total": 111,
+          "pct": 65.77
+        }
+      },
+      "median_id_nmse": 6.9283e-14,
+      "mean_id_acc01_pct": 89.77,
+      "median_ood_nmse_synth": 2.5888e-06,
+      "mean_ood_acc01_synth_pct": 77.58,
+      "counterfactual_raw_mse_sa": 207,
+      "total_model_responses": 9922,
+      "total_tool_batches": 4966
+    },
+    {
+      "run_id": "deepseek-claude-code-scripts",
+      "model": "DeepSeek V4.1 Flash",
+      "host": "Claude Code",
+      "configuration": "Scripts Only",
+      "sa_count": 258,
+      "planned_total": 351,
+      "sa_pct": 73.5,
+      "scorable": 327,
+      "unscored_cases": 24,
+      "unscored_zero_tool_batches": 23,
+      "conditions": {
+        "synth": {
+          "sa": 44,
+          "total": 129,
+          "pct": 34.11
+        },
+        "transform": {
+          "sa": 109,
+          "total": 111,
+          "pct": 98.2
+        },
+        "transform_anon": {
+          "sa": 105,
+          "total": 111,
+          "pct": 94.59
+        }
+      },
+      "median_id_nmse": 1.5017e-14,
+      "mean_id_acc01_pct": 98.29,
+      "median_ood_nmse_synth": 5.4584e-09,
+      "mean_ood_acc01_synth_pct": 93.07,
+      "counterfactual_raw_mse_sa": 257,
+      "total_model_responses": 9504,
+      "total_tool_batches": 6907
+    },
+    {
+      "run_id": "deepseek-claude-code-full",
+      "model": "DeepSeek V4.1 Flash",
+      "host": "Claude Code",
+      "configuration": "Full Skill 0.3.2",
+      "sa_count": 262,
+      "planned_total": 351,
+      "sa_pct": 74.64,
+      "scorable": 350,
+      "unscored_cases": 1,
+      "unscored_zero_tool_batches": 1,
+      "conditions": {
+        "synth": {
+          "sa": 53,
+          "total": 129,
+          "pct": 41.09
+        },
+        "transform": {
+          "sa": 106,
+          "total": 111,
+          "pct": 95.5
+        },
+        "transform_anon": {
+          "sa": 103,
+          "total": 111,
+          "pct": 92.79
+        }
+      },
+      "median_id_nmse": 1.6185000000000002e-14,
+      "mean_id_acc01_pct": 97.63,
+      "median_ood_nmse_synth": 3.5192500000000002e-09,
+      "mean_ood_acc01_synth_pct": 92.56,
+      "counterfactual_raw_mse_sa": 258,
+      "total_model_responses": 10012,
+      "total_tool_batches": 7433
+    },
+    {
+      "run_id": "glm-codex-full",
+      "model": "GLM-5.3 Flash",
+      "host": "Codex",
+      "configuration": "Full Skill 0.3.2",
+      "sa_count": 244,
+      "planned_total": 351,
+      "sa_pct": 69.52,
+      "scorable": 346,
+      "unscored_cases": 5,
+      "unscored_zero_tool_batches": 3,
+      "conditions": {
+        "synth": {
+          "sa": 42,
+          "total": 129,
+          "pct": 32.56
+        },
+        "transform": {
+          "sa": 107,
+          "total": 111,
+          "pct": 96.4
+        },
+        "transform_anon": {
+          "sa": 95,
+          "total": 111,
+          "pct": 85.59
+        }
+      },
+      "median_id_nmse": 2.4946e-14,
+      "mean_id_acc01_pct": 95.27,
+      "median_ood_nmse_synth": 1.0254500000000001e-08,
+      "mean_ood_acc01_synth_pct": 90.53,
+      "counterfactual_raw_mse_sa": 241,
+      "total_model_responses": 7976,
+      "total_tool_batches": 5506
+    },
+    {
+      "run_id": "glm-claude-code-full",
+      "model": "GLM-5.3 Flash",
+      "host": "Claude Code",
+      "configuration": "Full Skill 0.3.2",
+      "sa_count": 248,
+      "planned_total": 351,
+      "sa_pct": 70.66,
+      "scorable": 350,
+      "unscored_cases": 1,
+      "unscored_zero_tool_batches": 0,
+      "conditions": {
+        "synth": {
+          "sa": 47,
+          "total": 129,
+          "pct": 36.43
+        },
+        "transform": {
+          "sa": 105,
+          "total": 111,
+          "pct": 94.59
+        },
+        "transform_anon": {
+          "sa": 96,
+          "total": 111,
+          "pct": 86.49
+        }
+      },
+      "median_id_nmse": 2.44535e-14,
+      "mean_id_acc01_pct": 96.4,
+      "median_ood_nmse_synth": 1.0239e-08,
+      "mean_ood_acc01_synth_pct": 93.06,
+      "counterfactual_raw_mse_sa": 247,
+      "total_model_responses": 8789,
+      "total_tool_batches": 8291
+    },
+    {
+      "run_id": "deepseek-srharness",
+      "model": "DeepSeek V4.1 Flash",
+      "host": "SRHarness",
+      "configuration": "Local Native",
+      "sa_count": 226,
+      "planned_total": 351,
+      "sa_pct": 64.39,
+      "scorable": 350,
+      "unscored_cases": 1,
+      "unscored_zero_tool_batches": null,
+      "conditions": {
+        "synth": {
+          "sa": 27,
+          "total": 129,
+          "pct": 20.93
+        },
+        "transform": {
+          "sa": 106,
+          "total": 111,
+          "pct": 95.5
+        },
+        "transform_anon": {
+          "sa": 93,
+          "total": 111,
+          "pct": 83.78
+        }
+      },
+      "median_id_nmse": 3.2535e-14,
+      "mean_id_acc01_pct": 96.09,
+      "median_ood_nmse_synth": 1.02981e-07,
+      "mean_ood_acc01_synth_pct": 91.76,
+      "counterfactual_raw_mse_sa": null,
+      "total_model_responses": null,
+      "total_tool_batches": null
+    }
+  ],
+  "synth_subdomains": [
+    {
+      "run_id": "deepseek-codex-native",
+      "model": "DeepSeek V4.1 Flash",
+      "host": "Codex",
+      "configuration": "Native Agent",
+      "subdomains": {
+        "bio_pop_growth": {
+          "sa": 4,
+          "total": 24,
+          "mean_ood_acc01_pct": 88.74
+        },
+        "chem_react": {
+          "sa": 15,
+          "total": 36,
+          "mean_ood_acc01_pct": 79.32
+        },
+        "matsci": {
+          "sa": 3,
+          "total": 25,
+          "mean_ood_acc01_pct": 93.53
+        },
+        "phys_osc": {
+          "sa": 10,
+          "total": 44,
+          "mean_ood_acc01_pct": 82.47
+        }
+      }
+    },
+    {
+      "run_id": "deepseek-codex-scripts",
+      "model": "DeepSeek V4.1 Flash",
+      "host": "Codex",
+      "configuration": "Scripts Only",
+      "subdomains": {
+        "bio_pop_growth": {
+          "sa": 5,
+          "total": 24,
+          "mean_ood_acc01_pct": 78.89
+        },
+        "chem_react": {
+          "sa": 17,
+          "total": 36,
+          "mean_ood_acc01_pct": 88.52
+        },
+        "matsci": {
+          "sa": 2,
+          "total": 25,
+          "mean_ood_acc01_pct": 96.23
+        },
+        "phys_osc": {
+          "sa": 24,
+          "total": 44,
+          "mean_ood_acc01_pct": 88.49
+        }
+      }
+    },
+    {
+      "run_id": "deepseek-codex-full",
+      "model": "DeepSeek V4.1 Flash",
+      "host": "Codex",
+      "configuration": "Full Skill 0.3.2",
+      "subdomains": {
+        "bio_pop_growth": {
+          "sa": 5,
+          "total": 24,
+          "mean_ood_acc01_pct": 84.63
+        },
+        "chem_react": {
+          "sa": 16,
+          "total": 36,
+          "mean_ood_acc01_pct": 90.81
+        },
+        "matsci": {
+          "sa": 0,
+          "total": 25,
+          "mean_ood_acc01_pct": 100.0
+        },
+        "phys_osc": {
+          "sa": 24,
+          "total": 44,
+          "mean_ood_acc01_pct": 91.18
+        }
+      }
+    },
+    {
+      "run_id": "deepseek-claude-code-native",
+      "model": "DeepSeek V4.1 Flash",
+      "host": "Claude Code",
+      "configuration": "Native Agent",
+      "subdomains": {
+        "bio_pop_growth": {
+          "sa": 4,
+          "total": 24,
+          "mean_ood_acc01_pct": 71.23
+        },
+        "chem_react": {
+          "sa": 14,
+          "total": 36,
+          "mean_ood_acc01_pct": 75.37
+        },
+        "matsci": {
+          "sa": 2,
+          "total": 25,
+          "mean_ood_acc01_pct": 95.83
+        },
+        "phys_osc": {
+          "sa": 8,
+          "total": 44,
+          "mean_ood_acc01_pct": 72.07
+        }
+      }
+    },
+    {
+      "run_id": "deepseek-claude-code-scripts",
+      "model": "DeepSeek V4.1 Flash",
+      "host": "Claude Code",
+      "configuration": "Scripts Only",
+      "subdomains": {
+        "bio_pop_growth": {
+          "sa": 5,
+          "total": 24,
+          "mean_ood_acc01_pct": 91.63
+        },
+        "chem_react": {
+          "sa": 17,
+          "total": 36,
+          "mean_ood_acc01_pct": 92.7
+        },
+        "matsci": {
+          "sa": 2,
+          "total": 25,
+          "mean_ood_acc01_pct": 100.0
+        },
+        "phys_osc": {
+          "sa": 20,
+          "total": 44,
+          "mean_ood_acc01_pct": 90.12
+        }
+      }
+    },
+    {
+      "run_id": "deepseek-claude-code-full",
+      "model": "DeepSeek V4.1 Flash",
+      "host": "Claude Code",
+      "configuration": "Full Skill 0.3.2",
+      "subdomains": {
+        "bio_pop_growth": {
+          "sa": 6,
+          "total": 24,
+          "mean_ood_acc01_pct": 95.33
+        },
+        "chem_react": {
+          "sa": 19,
+          "total": 36,
+          "mean_ood_acc01_pct": 84.19
+        },
+        "matsci": {
+          "sa": 2,
+          "total": 25,
+          "mean_ood_acc01_pct": 100.0
+        },
+        "phys_osc": {
+          "sa": 26,
+          "total": 44,
+          "mean_ood_acc01_pct": 93.48
+        }
+      }
+    },
+    {
+      "run_id": "glm-codex-full",
+      "model": "GLM-5.3 Flash",
+      "host": "Codex",
+      "configuration": "Full Skill 0.3.2",
+      "subdomains": {
+        "bio_pop_growth": {
+          "sa": 4,
+          "total": 24,
+          "mean_ood_acc01_pct": 84.12
+        },
+        "chem_react": {
+          "sa": 15,
+          "total": 36,
+          "mean_ood_acc01_pct": 87.79
+        },
+        "matsci": {
+          "sa": 0,
+          "total": 25,
+          "mean_ood_acc01_pct": 97.08
+        },
+        "phys_osc": {
+          "sa": 23,
+          "total": 44,
+          "mean_ood_acc01_pct": 92.88
+        }
+      }
+    },
+    {
+      "run_id": "glm-claude-code-full",
+      "model": "GLM-5.3 Flash",
+      "host": "Claude Code",
+      "configuration": "Full Skill 0.3.2",
+      "subdomains": {
+        "bio_pop_growth": {
+          "sa": 6,
+          "total": 24,
+          "mean_ood_acc01_pct": 87.08
+        },
+        "chem_react": {
+          "sa": 16,
+          "total": 36,
+          "mean_ood_acc01_pct": 91.29
+        },
+        "matsci": {
+          "sa": 1,
+          "total": 25,
+          "mean_ood_acc01_pct": 100.0
+        },
+        "phys_osc": {
+          "sa": 24,
+          "total": 44,
+          "mean_ood_acc01_pct": 93.83
+        }
+      }
+    },
+    {
+      "run_id": "deepseek-srharness",
+      "model": "DeepSeek V4.1 Flash",
+      "host": "SRHarness",
+      "configuration": "Local Native",
+      "subdomains": {
+        "bio_pop_growth": {
+          "sa": 2,
+          "total": 24,
+          "mean_ood_acc01_pct": 92.27
+        },
+        "chem_react": {
+          "sa": 13,
+          "total": 36,
+          "mean_ood_acc01_pct": 92.14
+        },
+        "matsci": {
+          "sa": 2,
+          "total": 25,
+          "mean_ood_acc01_pct": 100.0
+        },
+        "phys_osc": {
+          "sa": 10,
+          "total": 44,
+          "mean_ood_acc01_pct": 86.5
+        }
+      }
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "comparison": "Codex: Native -> Scripts Only",
+      "paired_cases": 344,
+      "gain": 67,
+      "loss": 17,
+      "net_sa": 50,
+      "condition_net_sa": {
+        "synth": 16,
+        "transform": 7,
+        "transform_anon": 27
+      },
+      "paired_synth_ood_acc01": {
+        "n": 111,
+        "a_pct": 85.67,
+        "b_pct": 88.26,
+        "delta_pp": 2.59
+      }
+    },
+    {
+      "comparison": "Codex: Scripts Only -> Full Skill",
+      "paired_cases": 347,
+      "gain": 19,
+      "loss": 17,
+      "net_sa": 2,
+      "condition_net_sa": {
+        "synth": -3,
+        "transform": 0,
+        "transform_anon": 5
+      },
+      "paired_synth_ood_acc01": {
+        "n": 119,
+        "a_pct": 88.12,
+        "b_pct": 92.11,
+        "delta_pp": 3.98
+      }
+    },
+    {
+      "comparison": "Codex: Native -> Full Skill",
+      "paired_cases": 348,
+      "gain": 71,
+      "loss": 19,
+      "net_sa": 52,
+      "condition_net_sa": {
+        "synth": 13,
+        "transform": 6,
+        "transform_anon": 33
+      },
+      "paired_synth_ood_acc01": {
+        "n": 117,
+        "a_pct": 84.71,
+        "b_pct": 92.42,
+        "delta_pp": 7.72
+      }
+    },
+    {
+      "comparison": "Claude Code: Native -> Scripts Only",
+      "paired_cases": 304,
+      "gain": 45,
+      "loss": 9,
+      "net_sa": 36,
+      "condition_net_sa": {
+        "synth": 14,
+        "transform": 1,
+        "transform_anon": 21
+      },
+      "paired_synth_ood_acc01": {
+        "n": 101,
+        "a_pct": 80.97,
+        "b_pct": 93.51,
+        "delta_pp": 12.54
+      }
+    },
+    {
+      "comparison": "Claude Code: Scripts Only -> Full Skill",
+      "paired_cases": 327,
+      "gain": 14,
+      "loss": 15,
+      "net_sa": -1,
+      "condition_net_sa": {
+        "synth": 7,
+        "transform": -5,
+        "transform_anon": -3
+      },
+      "paired_synth_ood_acc01": {
+        "n": 108,
+        "a_pct": 93.0,
+        "b_pct": 95.86,
+        "delta_pp": 2.85
+      }
+    },
+    {
+      "comparison": "Claude Code: Native -> Full Skill",
+      "paired_cases": 325,
+      "gain": 48,
+      "loss": 11,
+      "net_sa": 37,
+      "condition_net_sa": {
+        "synth": 21,
+        "transform": -3,
+        "transform_anon": 19
+      },
+      "paired_synth_ood_acc01": {
+        "n": 118,
+        "a_pct": 77.53,
+        "b_pct": 94.43,
+        "delta_pp": 16.91
+      }
+    },
+    {
+      "comparison": "DeepSeek: SRHarness -> Codex Full Skill",
+      "paired_cases": 350,
+      "gain": 44,
+      "loss": 15,
+      "net_sa": 29,
+      "condition_net_sa": {
+        "synth": 18,
+        "transform": -1,
+        "transform_anon": 12
+      },
+      "paired_synth_ood_acc01": {
+        "n": 125,
+        "a_pct": 91.56,
+        "b_pct": 91.86,
+        "delta_pp": 0.29
+      }
+    },
+    {
+      "comparison": "DeepSeek: SRHarness -> Claude Code Full Skill",
+      "paired_cases": 349,
+      "gain": 49,
+      "loss": 12,
+      "net_sa": 37,
+      "condition_net_sa": {
+        "synth": 26,
+        "transform": 0,
+        "transform_anon": 11
+      },
+      "paired_synth_ood_acc01": {
+        "n": 127,
+        "a_pct": 91.7,
+        "b_pct": 92.5,
+        "delta_pp": 0.8
+      }
+    },
+    {
+      "comparison": "GLM-5.3 vs SRHarness(DS): SRH -> GLM Codex Full",
+      "paired_cases": 345,
+      "gain": 38,
+      "loss": 18,
+      "net_sa": 20,
+      "condition_net_sa": {
+        "synth": 16,
+        "transform": 2,
+        "transform_anon": 2
+      },
+      "paired_synth_ood_acc01": {
+        "n": 125,
+        "a_pct": 92.34,
+        "b_pct": 90.45,
+        "delta_pp": -1.89
+      }
+    },
+    {
+      "comparison": "GLM-5.3 vs SRHarness(DS): SRH -> GLM Claude Code Full",
+      "paired_cases": 349,
+      "gain": 43,
+      "loss": 21,
+      "net_sa": 22,
+      "condition_net_sa": {
+        "synth": 20,
+        "transform": -1,
+        "transform_anon": 3
+      },
+      "paired_synth_ood_acc01": {
+        "n": 128,
+        "a_pct": 91.76,
+        "b_pct": 93.01,
+        "delta_pp": 1.25
+      }
+    }
+  ]
+}

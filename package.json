@@ -1,0 +1,46 @@
+{
+  "name": "symbolic-evolution",
+  "version": "0.3.2",
+  "description": "Portable Agent Skills for symbolic regression across Codex and Claude Code (Full Skill, Scripts-Only, and Native-Agent ablation variants) with verified 9-run LLM-SRBench results.",
+  "main": "index.js",
+  "bin": {
+    "symbolic-evolution": "bin/symbolic-evolution.js"
+  },
+  "scripts": {
+    "postinstall": "node scripts/postinstall.js",
+    "list": "node bin/symbolic-evolution.js list",
+    "verify": "node bin/symbolic-evolution.js verify",
+    "results": "node bin/symbolic-evolution.js results",
+    "install:full": "node bin/symbolic-evolution.js install --variant full-skill --target all --scope project",
+    "install:all": "node bin/symbolic-evolution.js install --variant all --target all --scope project"
+  },
+  "files": [
+    "README.md",
+    "LICENSE",
+    "index.js",
+    "bin/",
+    "scripts/",
+    "skills/",
+    "results/",
+    "assets/"
+  ],
+  "keywords": [
+    "agent-skills",
+    "symbolic-regression",
+    "scientific-discovery",
+    "codex",
+    "claude-code",
+    "llm-srbench",
+    "symbolic-evolution"
+  ],
+  "author": "Anonymous Authors",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/paper-anonymous-2027/SymbolicEvolution.git"
+  },
+  "homepage": "https://github.com/paper-anonymous-2027/SymbolicEvolution#readme"
+}

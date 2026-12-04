@@ -1,0 +1,390 @@
+{
+  "overview": {
+    "cases": 351,
+    "native_available": 350,
+    "recovered": {
+      "codex": 244,
+      "claude_code": 248,
+      "srharness": 226
+    },
+    "id": {
+      "cases": 344,
+      "medians": {
+        "codex": {
+          "mse": 1.186179604838356e-12,
+          "nmse": 2.494051801273116e-14,
+          "r2": 0.999999999999975,
+          "acc01": 1.0,
+          "mape": 2.089832490947571e-07,
+          "kdt": 0.9999999574978741
+        },
+        "claude_code": {
+          "mse": 9.604042791195807e-13,
+          "nmse": 2.4240832742404544e-14,
+          "r2": 0.9999999999999758,
+          "acc01": 1.0,
+          "mape": 2.0409085922146906e-07,
+          "kdt": 0.9999999574978742
+        },
+        "srharness": {
+          "mse": 7.339240875378321e-12,
+          "nmse": 3.225972404431012e-14,
+          "r2": 0.9999999999999678,
+          "acc01": 1.0,
+          "mape": 2.2646996838343162e-07,
+          "kdt": 0.9999999524976243
+        }
+      }
+    },
+    "ood": {
+      "cases": 125,
+      "medians": {
+        "codex": {
+          "mse": 8.1626868304918e-12,
+          "nmse": 1.0239172535970305e-08,
+          "r2": 0.9999999897608275,
+          "acc01": 1.0,
+          "mape": 0.00013948170059971946,
+          "kdt": 0.9999999999999999
+        },
+        "claude_code": {
+          "mse": 4.944757703966624e-12,
+          "nmse": 1.0239172535970305e-08,
+          "r2": 0.9999999897608275,
+          "acc01": 1.0,
+          "mape": 0.00010463605725614113,
+          "kdt": 0.9999999999999999
+        },
+        "srharness": {
+          "mse": 6.249848471760147e-10,
+          "nmse": 1.1742257922444128e-07,
+          "r2": 0.9999998825774208,
+          "acc01": 1.0,
+          "mape": 0.0003947557417080509,
+          "kdt": 0.9999839679358716
+        }
+      }
+    }
+  },
+  "groups": {
+    "synth": {
+      "cases": 129,
+      "native_available": 128,
+      "recovered": {
+        "codex": 42,
+        "claude_code": 47,
+        "srharness": 27
+      },
+      "id": {
+        "cases": 125,
+        "medians": {
+          "codex": {
+            "mse": 3.458832690560611e-11,
+            "nmse": 2.1699023884046884e-12,
+            "r2": 0.9999999999978301,
+            "acc01": 1.0,
+            "mape": 0.0001683255463790912,
+            "kdt": 0.9999839679358716
+          },
+          "claude_code": {
+            "mse": 9.810454302805711e-12,
+            "nmse": 6.758662485736451e-13,
+            "r2": 0.9999999999993241,
+            "acc01": 1.0,
+            "mape": 8.109957534342772e-05,
+            "kdt": 0.9999999999999999
+          },
+          "srharness": {
+            "mse": 3.222589928364518e-10,
+            "nmse": 9.23958074927599e-11,
+            "r2": 0.9999999999076042,
+            "acc01": 1.0,
+            "mape": 0.00032457811040436567,
+            "kdt": 0.9999839678073561
+          }
+        }
+      },
+      "ood": {
+        "cases": 125,
+        "medians": {
+          "codex": {
+            "mse": 8.1626868304918e-12,
+            "nmse": 1.0239172535970305e-08,
+            "r2": 0.9999999897608275,
+            "acc01": 1.0,
+            "mape": 0.00013948170059971946,
+            "kdt": 0.9999999999999999
+          },
+          "claude_code": {
+            "mse": 4.944757703966624e-12,
+            "nmse": 1.0239172535970305e-08,
+            "r2": 0.9999999897608275,
+            "acc01": 1.0,
+            "mape": 0.00010463605725614113,
+            "kdt": 0.9999999999999999
+          },
+          "srharness": {
+            "mse": 6.249848471760147e-10,
+            "nmse": 1.1742257922444128e-07,
+            "r2": 0.9999998825774208,
+            "acc01": 1.0,
+            "mape": 0.0003947557417080509,
+            "kdt": 0.9999839679358716
+          }
+        }
+      }
+    },
+    "transform_anon": {
+      "cases": 111,
+      "native_available": 111,
+      "recovered": {
+        "codex": 95,
+        "claude_code": 96,
+        "srharness": 93
+      },
+      "id": {
+        "cases": 110,
+        "medians": {
+          "codex": {
+            "mse": 8.757188243326025e-13,
+            "nmse": 1.054657142365408e-14,
+            "r2": 0.9999999999999895,
+            "acc01": 1.0,
+            "mape": 8.712429892516725e-08,
+            "kdt": 0.9999999562478119
+          },
+          "claude_code": {
+            "mse": 9.794221366550032e-13,
+            "nmse": 1.046595164141443e-14,
+            "r2": 0.9999999999999896,
+            "acc01": 1.0,
+            "mape": 7.642991986976375e-08,
+            "kdt": 0.9999999562478119
+          },
+          "srharness": {
+            "mse": 1.504600799504998e-12,
+            "nmse": 1.0078629132904638e-14,
+            "r2": 0.9999999999999899,
+            "acc01": 1.0,
+            "mape": 7.642991987312397e-08,
+            "kdt": 0.9999999574978741
+          }
+        }
+      },
+      "ood": {
+        "cases": 0,
+        "medians": {
+          "codex": {
+            "mse": null,
+            "nmse": null,
+            "r2": null,
+            "acc01": null,
+            "mape": null,
+            "kdt": null
+          },
+          "claude_code": {
+            "mse": null,
+            "nmse": null,
+            "r2": null,
+            "acc01": null,
+            "mape": null,
+            "kdt": null
+          },
+          "srharness": {
+            "mse": null,
+            "nmse": null,
+            "r2": null,
+            "acc01": null,
+            "mape": null,
+            "kdt": null
+          }
+        }
+      }
+    },
+    "transform": {
+      "cases": 111,
+      "native_available": 111,
+      "recovered": {
+        "codex": 107,
+        "claude_code": 105,
+        "srharness": 106
+      },
+      "id": {
+        "cases": 109,
+        "medians": {
+          "codex": {
+            "mse": 5.720534898570994e-13,
+            "nmse": 9.876646278315265e-15,
+            "r2": 0.9999999999999901,
+            "acc01": 1.0,
+            "mape": 6.651494124038817e-08,
+            "kdt": 0.9999999574978744
+          },
+          "claude_code": {
+            "mse": 5.809720552347479e-13,
+            "nmse": 9.876646278315265e-15,
+            "r2": 0.9999999999999901,
+            "acc01": 1.0,
+            "mape": 6.651494124038817e-08,
+            "kdt": 0.9999999574978744
+          },
+          "srharness": {
+            "mse": 5.863876041200368e-13,
+            "nmse": 9.759948365489982e-15,
+            "r2": 0.9999999999999902,
+            "acc01": 1.0,
+            "mape": 7.145734462414276e-08,
+            "kdt": 0.9999999574978744
+          }
+        }
+      },
+      "ood": {
+        "cases": 0,
+        "medians": {
+          "codex": {
+            "mse": null,
+            "nmse": null,
+            "r2": null,
+            "acc01": null,
+            "mape": null,
+            "kdt": null
+          },
+          "claude_code": {
+            "mse": null,
+            "nmse": null,
+            "r2": null,
+            "acc01": null,
+            "mape": null,
+            "kdt": null
+          },
+          "srharness": {
+            "mse": null,
+            "nmse": null,
+            "r2": null,
+            "acc01": null,
+            "mape": null,
+            "kdt": null
+          }
+        }
+      }
+    }
+  },
+  "usage": {
+    "codex": {
+      "known_usage_replies": 7976,
+      "zero_reply_cases": [
+        "transform--case_192",
+        "transform_anon--case_189",
+        "synth--case_109",
+        "synth--case_008",
+        "transform_anon--case_195",
+        "synth--case_079",
+        "synth--case_007",
+        "transform--case_328",
+        "transform--case_144",
+        "transform_anon--case_173",
+        "transform--case_312",
+        "transform--case_210",
+        "transform--case_216",
+        "transform--case_302",
+        "synth--case_042",
+        "synth--case_025"
+      ],
+      "unscored": [
+        {
+          "case": "synth--case_062",
+          "responses": 30,
+          "attempts": 30,
+          "evaluation_recorded": false,
+          "terminal": {
+            "prepare": 0,
+            "search": 0,
+            "usage": 0
+          }
+        },
+        {
+          "case": "synth--case_078",
+          "responses": 30,
+          "attempts": 32,
+          "evaluation_recorded": false,
+          "terminal": {
+            "prepare": 0,
+            "search": 0,
+            "usage": 0
+          }
+        },
+        {
+          "case": "synth--case_097",
+          "responses": 30,
+          "attempts": 33,
+          "evaluation_recorded": false,
+          "terminal": {
+            "prepare": 0,
+            "search": 0,
+            "usage": 0
+          }
+        },
+        {
+          "case": "transform--case_220",
+          "responses": 30,
+          "attempts": 30,
+          "evaluation_recorded": true,
+          "terminal": {
+            "prepare": 0,
+            "search": 0,
+            "evaluate": 0,
+            "usage": 0
+          }
+        },
+        {
+          "case": "transform--case_310",
+          "responses": 12,
+          "attempts": 14,
+          "evaluation_recorded": true,
+          "terminal": {
+            "prepare": 0,
+            "search": 0,
+            "evaluate": 0,
+            "usage": 0
+          }
+        }
+      ]
+    },
+    "claude_code": {
+      "known_usage_replies": 8789,
+      "zero_reply_cases": [],
+      "unscored": [
+        {
+          "case": "transform_anon--case_179",
+          "responses": 30,
+          "attempts": 31,
+          "evaluation_recorded": true,
+          "terminal": {
+            "prepare": 0,
+            "search": 0,
+            "evaluate": 0,
+            "usage": 0
+          }
+        }
+      ]
+    }
+  },
+  "usage_reconciliation_disclosure": {
+    "case": "transform_anon--case_163",
+    "attempt": 8,
+    "model": "z-ai/glm-5.3-flash",
+    "terminal_event": "message_stop",
+    "stop_reason": "end_turn",
+    "wire_usage": {
+      "input_tokens": 27492,
+      "output_tokens": 511,
+      "input_tokens_details": {
+        "cached_tokens": 26112
+      }
+    },
+    "ledger_recorded_responses": 8789,
+    "observed_complete_responses": 8790,
+    "http_attempts": 9206,
+    "number_of_formulas_changed": 0
+  }
+}

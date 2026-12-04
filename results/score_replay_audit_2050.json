@@ -1,0 +1,33 @@
+{
+  "cases_per_group": 351,
+  "relative_tolerance": 1e-10,
+  "absolute_tolerance": 1e-15,
+  "counts": {
+    "codex-full_skill": {
+      "verified": 351
+    },
+    "codex-native_agent": {
+      "verified": 349,
+      "unavailable": 2
+    },
+    "codex-scripts_only": {
+      "verified": 347,
+      "unavailable": 2,
+      "absence_verified": 2
+    },
+    "claude_code-full_skill": {
+      "verified": 350,
+      "unavailable": 1
+    },
+    "claude_code-native_agent": {
+      "verified": 326,
+      "unavailable": 24,
+      "absence_verified": 1
+    },
+    "claude_code-scripts_only": {
+      "verified": 327,
+      "unavailable": 23,
+      "absence_verified": 1
+    }
+  }
+}

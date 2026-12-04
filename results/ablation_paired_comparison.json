@@ -1,0 +1,1485 @@
+{
+  "metrics": {
+    "nmse": "median valid per-case test NMSE",
+    "acc01": "mean valid per-case test ACC0.1",
+    "sa": "benchmark numeric symbolic equivalence on ID"
+  },
+  "summary": {
+    "codex": {
+      "synth": {
+        "scheduled": 129,
+        "absolute": {
+          "full_skill": {
+            "id": {
+              "complete": 128,
+              "nmse": 5.770383528533388e-13,
+              "acc01": 0.9725
+            },
+            "ood": {
+              "complete": 126,
+              "nmse": 4.310669870005862e-09,
+              "acc01": 0.9151111111111111
+            },
+            "sa_pass": 45,
+            "sa_known": 129,
+            "responses": 3692
+          },
+          "native_agent": {
+            "id": {
+              "complete": 129,
+              "nmse": 7.44933782668432e-12,
+              "acc01": 0.9675658914728682
+            },
+            "ood": {
+              "complete": 121,
+              "nmse": 8.227629614513445e-07,
+              "acc01": 0.8417520661157025
+            },
+            "sa_pass": 32,
+            "sa_known": 129,
+            "responses": 3694
+          },
+          "scripts_only": {
+            "id": {
+              "complete": 127,
+              "nmse": 4.63007310710001e-13,
+              "acc01": 0.9709763779527559
+            },
+            "ood": {
+              "complete": 120,
+              "nmse": 4.847823743966592e-09,
+              "acc01": 0.8822166666666666
+            },
+            "sa_pass": 48,
+            "sa_known": 128,
+            "responses": 3556
+          }
+        },
+        "paired": {
+          "native_agent__scripts_only": {
+            "id": {
+              "before": {
+                "complete": 127,
+                "nmse": 3.8847745149438276e-12,
+                "acc01": 0.9730708661417323
+              },
+              "after": {
+                "complete": 127,
+                "nmse": 4.63007310710001e-13,
+                "acc01": 0.9709763779527559
+              },
+              "complete": 127,
+              "change": {
+                "nmse": -3.4217672042338265e-12,
+                "acc01": -0.0020944881889763955
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 112,
+                "nmse": 4.751734444182486e-07,
+                "acc01": 0.8490892857142857
+              },
+              "after": {
+                "complete": 112,
+                "nmse": 4.847823743966592e-09,
+                "acc01": 0.8775714285714286
+              },
+              "complete": 112,
+              "change": {
+                "nmse": -4.70325620674282e-07,
+                "acc01": 0.0284821428571429
+              }
+            },
+            "sa": {
+              "complete": 128,
+              "gained": 26,
+              "lost": 10,
+              "net_gain": 16,
+              "before": 32,
+              "after": 48
+            }
+          },
+          "scripts_only__full_skill": {
+            "id": {
+              "before": {
+                "complete": 126,
+                "nmse": 4.413025844795703e-13,
+                "acc01": 0.9707777777777777
+              },
+              "after": {
+                "complete": 126,
+                "nmse": 5.348978021090285e-13,
+                "acc01": 0.9734603174603175
+              },
+              "complete": 126,
+              "change": {
+                "nmse": 9.359521762945814e-14,
+                "acc01": 0.0026825396825397307
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 119,
+                "nmse": 4.706889550978567e-09,
+                "acc01": 0.8812268907563026
+              },
+              "after": {
+                "complete": 119,
+                "nmse": 3.3622637997456965e-09,
+                "acc01": 0.9210756302521008
+              },
+              "complete": 119,
+              "change": {
+                "nmse": -1.3446257512328705e-09,
+                "acc01": 0.03984873949579826
+              }
+            },
+            "sa": {
+              "complete": 128,
+              "gained": 9,
+              "lost": 12,
+              "net_gain": -3,
+              "before": 48,
+              "after": 45
+            }
+          },
+          "native_agent__full_skill": {
+            "id": {
+              "before": {
+                "complete": 128,
+                "nmse": 5.667056170814074e-12,
+                "acc01": 0.967328125
+              },
+              "after": {
+                "complete": 128,
+                "nmse": 5.770383528533388e-13,
+                "acc01": 0.9725
+              },
+              "complete": 128,
+              "change": {
+                "nmse": -5.090017817960735e-12,
+                "acc01": 0.005171875000000048
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 118,
+                "nmse": 6.92619886452962e-07,
+                "acc01": 0.8399322033898305
+              },
+              "after": {
+                "complete": 118,
+                "nmse": 4.310669870005862e-09,
+                "acc01": 0.9164067796610169
+              },
+              "complete": 118,
+              "change": {
+                "nmse": -6.883092165829561e-07,
+                "acc01": 0.07647457627118637
+              }
+            },
+            "sa": {
+              "complete": 129,
+              "gained": 26,
+              "lost": 13,
+              "net_gain": 13,
+              "before": 32,
+              "after": 45
+            }
+          }
+        }
+      },
+      "transform": {
+        "scheduled": 111,
+        "absolute": {
+          "full_skill": {
+            "id": {
+              "complete": 111,
+              "nmse": 1.0385586718477648e-14,
+              "acc01": 0.98215
+            },
+            "ood": {
+              "complete": 0,
+              "nmse": null,
+              "acc01": null
+            },
+            "sa_pass": 105,
+            "sa_known": 111,
+            "responses": 2584
+          },
+          "native_agent": {
+            "id": {
+              "complete": 110,
+              "nmse": 9.7057431358715e-15,
+              "acc01": 0.9798387103941091
+            },
+            "ood": {
+              "complete": 0,
+              "nmse": null,
+              "acc01": null
+            },
+            "sa_pass": 99,
+            "sa_known": 110,
+            "responses": 2869
+          },
+          "scripts_only": {
+            "id": {
+              "complete": 110,
+              "nmse": 9.876646278315265e-15,
+              "acc01": 0.98381
+            },
+            "ood": {
+              "complete": 0,
+              "nmse": null,
+              "acc01": null
+            },
+            "sa_pass": 105,
+            "sa_known": 110,
+            "responses": 2284
+          }
+        },
+        "paired": {
+          "native_agent__scripts_only": {
+            "id": {
+              "before": {
+                "complete": 109,
+                "nmse": 9.7057431358715e-15,
+                "acc01": 0.979653744434422
+              },
+              "after": {
+                "complete": 109,
+                "nmse": 9.876646278315265e-15,
+                "acc01": 0.9844366972477064
+              },
+              "complete": 109,
+              "change": {
+                "nmse": 1.7090314244376556e-16,
+                "acc01": 0.004782952813284447
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "after": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "complete": 0,
+              "change": {
+                "nmse": null,
+                "acc01": null
+              }
+            },
+            "sa": {
+              "complete": 109,
+              "gained": 10,
+              "lost": 3,
+              "net_gain": 7,
+              "before": 98,
+              "after": 105
+            }
+          },
+          "scripts_only__full_skill": {
+            "id": {
+              "before": {
+                "complete": 110,
+                "nmse": 9.876646278315265e-15,
+                "acc01": 0.98381
+              },
+              "after": {
+                "complete": 110,
+                "nmse": 1.0131116498396457e-14,
+                "acc01": 0.9910386363636363
+              },
+              "complete": 110,
+              "change": {
+                "nmse": 2.5447022008119147e-16,
+                "acc01": 0.007228636363636354
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "after": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "complete": 0,
+              "change": {
+                "nmse": null,
+                "acc01": null
+              }
+            },
+            "sa": {
+              "complete": 110,
+              "gained": 2,
+              "lost": 2,
+              "net_gain": 0,
+              "before": 105,
+              "after": 105
+            }
+          },
+          "native_agent__full_skill": {
+            "id": {
+              "before": {
+                "complete": 110,
+                "nmse": 9.7057431358715e-15,
+                "acc01": 0.9798387103941091
+              },
+              "after": {
+                "complete": 110,
+                "nmse": 1.0131116498396457e-14,
+                "acc01": 0.9839027272727273
+              },
+              "complete": 110,
+              "change": {
+                "nmse": 4.2537336252495703e-16,
+                "acc01": 0.004064016878618237
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "after": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "complete": 0,
+              "change": {
+                "nmse": null,
+                "acc01": null
+              }
+            },
+            "sa": {
+              "complete": 110,
+              "gained": 10,
+              "lost": 4,
+              "net_gain": 6,
+              "before": 99,
+              "after": 105
+            }
+          }
+        }
+      },
+      "transform_anon": {
+        "scheduled": 111,
+        "absolute": {
+          "full_skill": {
+            "id": {
+              "complete": 111,
+              "nmse": 9.876646278315265e-15,
+              "acc01": 0.9730545045045045
+            },
+            "ood": {
+              "complete": 0,
+              "nmse": null,
+              "acc01": null
+            },
+            "sa_pass": 105,
+            "sa_known": 111,
+            "responses": 2755
+          },
+          "native_agent": {
+            "id": {
+              "complete": 110,
+              "nmse": 2.4453030934198193e-14,
+              "acc01": 0.9180532931865061
+            },
+            "ood": {
+              "complete": 0,
+              "nmse": null,
+              "acc01": null
+            },
+            "sa_pass": 71,
+            "sa_known": 110,
+            "responses": 3094
+          },
+          "scripts_only": {
+            "id": {
+              "complete": 109,
+              "nmse": 9.979868969368483e-15,
+              "acc01": 0.97525
+            },
+            "ood": {
+              "complete": 0,
+              "nmse": null,
+              "acc01": null
+            },
+            "sa_pass": 98,
+            "sa_known": 109,
+            "responses": 2352
+          }
+        },
+        "paired": {
+          "native_agent__scripts_only": {
+            "id": {
+              "before": {
+                "complete": 108,
+                "nmse": 2.1613308032099047e-14,
+                "acc01": 0.9240940949121821
+              },
+              "after": {
+                "complete": 108,
+                "nmse": 9.960721033926392e-15,
+                "acc01": 0.9750208333333333
+              },
+              "complete": 108,
+              "change": {
+                "nmse": -1.1652586998172655e-14,
+                "acc01": 0.05092673842115125
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "after": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "complete": 0,
+              "change": {
+                "nmse": null,
+                "acc01": null
+              }
+            },
+            "sa": {
+              "complete": 108,
+              "gained": 31,
+              "lost": 4,
+              "net_gain": 27,
+              "before": 70,
+              "after": 97
+            }
+          },
+          "scripts_only__full_skill": {
+            "id": {
+              "before": {
+                "complete": 109,
+                "nmse": 9.979868969368483e-15,
+                "acc01": 0.97525
+              },
+              "after": {
+                "complete": 109,
+                "nmse": 9.755143533583394e-15,
+                "acc01": 0.9725600917431193
+              },
+              "complete": 109,
+              "change": {
+                "nmse": -2.247254357850886e-16,
+                "acc01": -0.0026899082568806465
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "after": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "complete": 0,
+              "change": {
+                "nmse": null,
+                "acc01": null
+              }
+            },
+            "sa": {
+              "complete": 109,
+              "gained": 8,
+              "lost": 3,
+              "net_gain": 5,
+              "before": 98,
+              "after": 103
+            }
+          },
+          "native_agent__full_skill": {
+            "id": {
+              "before": {
+                "complete": 110,
+                "nmse": 2.4453030934198193e-14,
+                "acc01": 0.9180532931865061
+              },
+              "after": {
+                "complete": 110,
+                "nmse": 9.81589490594933e-15,
+                "acc01": 0.9728095454545455
+              },
+              "complete": 110,
+              "change": {
+                "nmse": -1.4637136028248862e-14,
+                "acc01": 0.054756252268039374
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "after": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "complete": 0,
+              "change": {
+                "nmse": null,
+                "acc01": null
+              }
+            },
+            "sa": {
+              "complete": 110,
+              "gained": 35,
+              "lost": 2,
+              "net_gain": 33,
+              "before": 71,
+              "after": 104
+            }
+          }
+        }
+      },
+      "all": {
+        "scheduled": 351,
+        "absolute": {
+          "full_skill": {
+            "id": {
+              "complete": 350,
+              "nmse": 1.658713172884874e-14,
+              "acc01": 0.9757362857142857
+            },
+            "ood": {
+              "complete": 126,
+              "nmse": 4.310669870005862e-09,
+              "acc01": 0.9151111111111111
+            },
+            "sa_pass": 255,
+            "sa_known": 351,
+            "responses": 9031
+          },
+          "native_agent": {
+            "id": {
+              "complete": 349,
+              "nmse": 6.9145035548984e-14,
+              "acc01": 0.9558284251973286
+            },
+            "ood": {
+              "complete": 121,
+              "nmse": 8.227629614513445e-07,
+              "acc01": 0.8417520661157025
+            },
+            "sa_pass": 202,
+            "sa_known": 349,
+            "responses": 9657
+          },
+          "scripts_only": {
+            "id": {
+              "complete": 346,
+              "nmse": 1.6584278692274158e-14,
+              "acc01": 0.9764027456647398
+            },
+            "ood": {
+              "complete": 120,
+              "nmse": 4.847823743966592e-09,
+              "acc01": 0.8822166666666666
+            },
+            "sa_pass": 251,
+            "sa_known": 347,
+            "responses": 8192
+          }
+        },
+        "paired": {
+          "native_agent__scripts_only": {
+            "id": {
+              "before": {
+                "complete": 344,
+                "nmse": 6.556318094132655e-14,
+                "acc01": 0.9597802918426386
+              },
+              "after": {
+                "complete": 344,
+                "nmse": 1.6443702586905237e-14,
+                "acc01": 0.9765111918604651
+              },
+              "complete": 344,
+              "change": {
+                "nmse": -4.911947835442131e-14,
+                "acc01": 0.01673090001782651
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 112,
+                "nmse": 4.751734444182486e-07,
+                "acc01": 0.8490892857142857
+              },
+              "after": {
+                "complete": 112,
+                "nmse": 4.847823743966592e-09,
+                "acc01": 0.8775714285714286
+              },
+              "complete": 112,
+              "change": {
+                "nmse": -4.70325620674282e-07,
+                "acc01": 0.0284821428571429
+              }
+            },
+            "sa": {
+              "complete": 345,
+              "gained": 67,
+              "lost": 17,
+              "net_gain": 50,
+              "before": 200,
+              "after": 250
+            }
+          },
+          "scripts_only__full_skill": {
+            "id": {
+              "before": {
+                "complete": 345,
+                "nmse": 1.6584278692274158e-14,
+                "acc01": 0.9763459420289855
+              },
+              "after": {
+                "complete": 345,
+                "nmse": 1.6068054499305296e-14,
+                "acc01": 0.9787805797101449
+              },
+              "complete": 345,
+              "change": {
+                "nmse": -5.162241929688626e-16,
+                "acc01": 0.0024346376811593684
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 119,
+                "nmse": 4.706889550978567e-09,
+                "acc01": 0.8812268907563026
+              },
+              "after": {
+                "complete": 119,
+                "nmse": 3.3622637997456965e-09,
+                "acc01": 0.9210756302521008
+              },
+              "complete": 119,
+              "change": {
+                "nmse": -1.3446257512328705e-09,
+                "acc01": 0.03984873949579826
+              }
+            },
+            "sa": {
+              "complete": 347,
+              "gained": 19,
+              "lost": 17,
+              "net_gain": 2,
+              "before": 251,
+              "after": 253
+            }
+          },
+          "native_agent__full_skill": {
+            "id": {
+              "before": {
+                "complete": 348,
+                "nmse": 6.79807297032916e-14,
+                "acc01": 0.9557072425111139
+              },
+              "after": {
+                "complete": 348,
+                "nmse": 1.6431547725749103e-14,
+                "acc01": 0.9762021551724138
+              },
+              "complete": 348,
+              "change": {
+                "nmse": -5.15491819775425e-14,
+                "acc01": 0.02049491266129988
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 118,
+                "nmse": 6.92619886452962e-07,
+                "acc01": 0.8399322033898305
+              },
+              "after": {
+                "complete": 118,
+                "nmse": 4.310669870005862e-09,
+                "acc01": 0.9164067796610169
+              },
+              "complete": 118,
+              "change": {
+                "nmse": -6.883092165829561e-07,
+                "acc01": 0.07647457627118637
+              }
+            },
+            "sa": {
+              "complete": 349,
+              "gained": 71,
+              "lost": 19,
+              "net_gain": 52,
+              "before": 202,
+              "after": 254
+            }
+          }
+        }
+      }
+    },
+    "claude_code": {
+      "synth": {
+        "scheduled": 129,
+        "absolute": {
+          "full_skill": {
+            "id": {
+              "complete": 129,
+              "nmse": 3.4667555976938956e-13,
+              "acc01": 0.9675503875968993
+            },
+            "ood": {
+              "complete": 128,
+              "nmse": 3.519241586191703e-09,
+              "acc01": 0.92559375
+            },
+            "sa_pass": 53,
+            "sa_known": 129,
+            "responses": 3847
+          },
+          "native_agent": {
+            "id": {
+              "complete": 119,
+              "nmse": 5.222709358461712e-09,
+              "acc01": 0.8394453781512605
+            },
+            "ood": {
+              "complete": 119,
+              "nmse": 2.5887762193518663e-06,
+              "acc01": 0.7758319327731092
+            },
+            "sa_pass": 28,
+            "sa_known": 119,
+            "responses": 3854
+          },
+          "scripts_only": {
+            "id": {
+              "complete": 109,
+              "nmse": 4.622145623325847e-13,
+              "acc01": 0.9644220183486238
+            },
+            "ood": {
+              "complete": 109,
+              "nmse": 5.4583525267840005e-09,
+              "acc01": 0.9306788990825688
+            },
+            "sa_pass": 44,
+            "sa_known": 109,
+            "responses": 3826
+          }
+        },
+        "paired": {
+          "native_agent__scripts_only": {
+            "id": {
+              "before": {
+                "complete": 101,
+                "nmse": 2.1347256217955445e-09,
+                "acc01": 0.8594257425742574
+              },
+              "after": {
+                "complete": 101,
+                "nmse": 5.597627642998791e-13,
+                "acc01": 0.9627722772277227
+              },
+              "complete": 101,
+              "change": {
+                "nmse": -2.1341658590312446e-09,
+                "acc01": 0.10334653465346533
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 101,
+                "nmse": 3.681663387780794e-07,
+                "acc01": 0.8097425742574258
+              },
+              "after": {
+                "complete": 101,
+                "nmse": 5.4583525267840005e-09,
+                "acc01": 0.9351485148514852
+              },
+              "complete": 101,
+              "change": {
+                "nmse": -3.627079862512954e-07,
+                "acc01": 0.1254059405940594
+              }
+            },
+            "sa": {
+              "complete": 101,
+              "gained": 22,
+              "lost": 8,
+              "net_gain": 14,
+              "before": 25,
+              "after": 39
+            }
+          },
+          "scripts_only__full_skill": {
+            "id": {
+              "before": {
+                "complete": 109,
+                "nmse": 4.622145623325847e-13,
+                "acc01": 0.9644220183486238
+              },
+              "after": {
+                "complete": 109,
+                "nmse": 2.0558295958974082e-13,
+                "acc01": 0.9798348623853211
+              },
+              "complete": 109,
+              "change": {
+                "nmse": -2.5663160274284387e-13,
+                "acc01": 0.015412844036697293
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 108,
+                "nmse": 5.425255012970954e-09,
+                "acc01": 0.930037037037037
+              },
+              "after": {
+                "complete": 108,
+                "nmse": 4.305051540667189e-10,
+                "acc01": 0.9585555555555556
+              },
+              "complete": 108,
+              "change": {
+                "nmse": -4.994749858904235e-09,
+                "acc01": 0.02851851851851861
+              }
+            },
+            "sa": {
+              "complete": 109,
+              "gained": 13,
+              "lost": 6,
+              "net_gain": 7,
+              "before": 44,
+              "after": 51
+            }
+          },
+          "native_agent__full_skill": {
+            "id": {
+              "before": {
+                "complete": 119,
+                "nmse": 5.222709358461712e-09,
+                "acc01": 0.8394453781512605
+              },
+              "after": {
+                "complete": 119,
+                "nmse": 3.4667555976938956e-13,
+                "acc01": 0.9727731092436975
+              },
+              "complete": 119,
+              "change": {
+                "nmse": -5.222362682901942e-09,
+                "acc01": 0.133327731092437
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 118,
+                "nmse": 1.9676738585076472e-06,
+                "acc01": 0.7752542372881356
+              },
+              "after": {
+                "complete": 118,
+                "nmse": 3.519241586191703e-09,
+                "acc01": 0.944322033898305
+              },
+              "complete": 118,
+              "change": {
+                "nmse": -1.9641546169214557e-06,
+                "acc01": 0.16906779661016946
+              }
+            },
+            "sa": {
+              "complete": 119,
+              "gained": 26,
+              "lost": 5,
+              "net_gain": 21,
+              "before": 28,
+              "after": 49
+            }
+          }
+        }
+      },
+      "transform": {
+        "scheduled": 111,
+        "absolute": {
+          "full_skill": {
+            "id": {
+              "complete": 111,
+              "nmse": 9.930619086539198e-15,
+              "acc01": 0.9869454954954955
+            },
+            "ood": {
+              "complete": 0,
+              "nmse": null,
+              "acc01": null
+            },
+            "sa_pass": 106,
+            "sa_known": 111,
+            "responses": 3094
+          },
+          "native_agent": {
+            "id": {
+              "complete": 109,
+              "nmse": 8.858863372395849e-15,
+              "acc01": 0.9817096330275229
+            },
+            "ood": {
+              "complete": 0,
+              "nmse": null,
+              "acc01": null
+            },
+            "sa_pass": 107,
+            "sa_known": 109,
+            "responses": 2943
+          },
+          "scripts_only": {
+            "id": {
+              "complete": 109,
+              "nmse": 8.858863371822779e-15,
+              "acc01": 1.0
+            },
+            "ood": {
+              "complete": 0,
+              "nmse": null,
+              "acc01": null
+            },
+            "sa_pass": 109,
+            "sa_known": 109,
+            "responses": 2811
+          }
+        },
+        "paired": {
+          "native_agent__scripts_only": {
+            "id": {
+              "before": {
+                "complete": 107,
+                "nmse": 8.627374123404648e-15,
+                "acc01": 0.9907135514018691
+              },
+              "after": {
+                "complete": 107,
+                "nmse": 8.627374123404648e-15,
+                "acc01": 1.0
+              },
+              "complete": 107,
+              "change": {
+                "nmse": 0.0,
+                "acc01": 0.00928644859813088
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "after": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "complete": 0,
+              "change": {
+                "nmse": null,
+                "acc01": null
+              }
+            },
+            "sa": {
+              "complete": 107,
+              "gained": 1,
+              "lost": 0,
+              "net_gain": 1,
+              "before": 106,
+              "after": 107
+            }
+          },
+          "scripts_only__full_skill": {
+            "id": {
+              "before": {
+                "complete": 109,
+                "nmse": 8.858863371822779e-15,
+                "acc01": 1.0
+              },
+              "after": {
+                "complete": 109,
+                "nmse": 9.876646278315265e-15,
+                "acc01": 0.9867059633027523
+              },
+              "complete": 109,
+              "change": {
+                "nmse": 1.0177829064924862e-15,
+                "acc01": -0.013294036697247713
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "after": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "complete": 0,
+              "change": {
+                "nmse": null,
+                "acc01": null
+              }
+            },
+            "sa": {
+              "complete": 109,
+              "gained": 0,
+              "lost": 5,
+              "net_gain": -5,
+              "before": 109,
+              "after": 104
+            }
+          },
+          "native_agent__full_skill": {
+            "id": {
+              "before": {
+                "complete": 109,
+                "nmse": 8.858863372395849e-15,
+                "acc01": 0.9817096330275229
+              },
+              "after": {
+                "complete": 109,
+                "nmse": 9.876646278315265e-15,
+                "acc01": 0.9867059633027523
+              },
+              "complete": 109,
+              "change": {
+                "nmse": 1.0177829059194166e-15,
+                "acc01": 0.004996330275229388
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "after": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "complete": 0,
+              "change": {
+                "nmse": null,
+                "acc01": null
+              }
+            },
+            "sa": {
+              "complete": 109,
+              "gained": 2,
+              "lost": 5,
+              "net_gain": -3,
+              "before": 107,
+              "after": 104
+            }
+          }
+        }
+      },
+      "transform_anon": {
+        "scheduled": 111,
+        "absolute": {
+          "full_skill": {
+            "id": {
+              "complete": 110,
+              "nmse": 1.0131100828999692e-14,
+              "acc01": 0.9757036363636363
+            },
+            "ood": {
+              "complete": 0,
+              "nmse": null,
+              "acc01": null
+            },
+            "sa_pass": 103,
+            "sa_known": 110,
+            "responses": 3071
+          },
+          "native_agent": {
+            "id": {
+              "complete": 98,
+              "nmse": 1.0626933636953982e-14,
+              "acc01": 0.8749684292516463
+            },
+            "ood": {
+              "complete": 0,
+              "nmse": null,
+              "acc01": null
+            },
+            "sa_pass": 73,
+            "sa_known": 98,
+            "responses": 3126
+          },
+          "scripts_only": {
+            "id": {
+              "complete": 109,
+              "nmse": 9.862551136812178e-15,
+              "acc01": 0.9841761467889908
+            },
+            "ood": {
+              "complete": 0,
+              "nmse": null,
+              "acc01": null
+            },
+            "sa_pass": 105,
+            "sa_known": 109,
+            "responses": 2867
+          }
+        },
+        "paired": {
+          "native_agent__scripts_only": {
+            "id": {
+              "before": {
+                "complete": 96,
+                "nmse": 1.0466063402100909e-14,
+                "acc01": 0.8821823548610557
+              },
+              "after": {
+                "complete": 96,
+                "nmse": 8.227373093536386e-15,
+                "acc01": 0.9911901041666666
+              },
+              "complete": 96,
+              "change": {
+                "nmse": -2.2386903085645233e-15,
+                "acc01": 0.10900774930561097
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "after": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "complete": 0,
+              "change": {
+                "nmse": null,
+                "acc01": null
+              }
+            },
+            "sa": {
+              "complete": 96,
+              "gained": 22,
+              "lost": 1,
+              "net_gain": 21,
+              "before": 72,
+              "after": 93
+            }
+          },
+          "scripts_only__full_skill": {
+            "id": {
+              "before": {
+                "complete": 109,
+                "nmse": 9.862551136812178e-15,
+                "acc01": 0.9841761467889908
+              },
+              "after": {
+                "complete": 109,
+                "nmse": 9.876646278315265e-15,
+                "acc01": 0.9754807339449542
+              },
+              "complete": 109,
+              "change": {
+                "nmse": 1.409514150308695e-17,
+                "acc01": -0.008695412844036632
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "after": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "complete": 0,
+              "change": {
+                "nmse": null,
+                "acc01": null
+              }
+            },
+            "sa": {
+              "complete": 109,
+              "gained": 1,
+              "lost": 4,
+              "net_gain": -3,
+              "before": 105,
+              "after": 102
+            }
+          },
+          "native_agent__full_skill": {
+            "id": {
+              "before": {
+                "complete": 97,
+                "nmse": 1.0546571424068187e-14,
+                "acc01": 0.8833969697593953
+              },
+              "after": {
+                "complete": 97,
+                "nmse": 8.627374123404648e-15,
+                "acc01": 0.9815051546391752
+              },
+              "complete": 97,
+              "change": {
+                "nmse": -1.91919730066354e-15,
+                "acc01": 0.0981081848797799
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "after": {
+                "complete": 0,
+                "nmse": null,
+                "acc01": null
+              },
+              "complete": 0,
+              "change": {
+                "nmse": null,
+                "acc01": null
+              }
+            },
+            "sa": {
+              "complete": 97,
+              "gained": 20,
+              "lost": 1,
+              "net_gain": 19,
+              "before": 73,
+              "after": 92
+            }
+          }
+        }
+      },
+      "all": {
+        "scheduled": 351,
+        "absolute": {
+          "full_skill": {
+            "id": {
+              "complete": 350,
+              "nmse": 1.6184902338884438e-14,
+              "acc01": 0.9762638571428571
+            },
+            "ood": {
+              "complete": 128,
+              "nmse": 3.519241586191703e-09,
+              "acc01": 0.92559375
+            },
+            "sa_pass": 262,
+            "sa_known": 350,
+            "responses": 10012
+          },
+          "native_agent": {
+            "id": {
+              "complete": 326,
+              "nmse": 6.928331424175351e-14,
+              "acc01": 0.897690969529636
+            },
+            "ood": {
+              "complete": 119,
+              "nmse": 2.5887762193518663e-06,
+              "acc01": 0.7758319327731092
+            },
+            "sa_pass": 208,
+            "sa_known": 326,
+            "responses": 9923
+          },
+          "scripts_only": {
+            "id": {
+              "complete": 327,
+              "nmse": 1.5016866437088546e-14,
+              "acc01": 0.9828660550458715
+            },
+            "ood": {
+              "complete": 109,
+              "nmse": 5.4583525267840005e-09,
+              "acc01": 0.9306788990825688
+            },
+            "sa_pass": 258,
+            "sa_known": 327,
+            "responses": 9504
+          }
+        },
+        "paired": {
+          "native_agent__scripts_only": {
+            "id": {
+              "before": {
+                "complete": 304,
+                "nmse": 2.549956501200256e-14,
+                "acc01": 0.9128218949561229
+              },
+              "after": {
+                "complete": 304,
+                "nmse": 1.508750580092118e-14,
+                "acc01": 0.9848495065789473
+              },
+              "complete": 304,
+              "change": {
+                "nmse": -1.041205921108138e-14,
+                "acc01": 0.07202761162282445
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 101,
+                "nmse": 3.681663387780794e-07,
+                "acc01": 0.8097425742574258
+              },
+              "after": {
+                "complete": 101,
+                "nmse": 5.4583525267840005e-09,
+                "acc01": 0.9351485148514852
+              },
+              "complete": 101,
+              "change": {
+                "nmse": -3.627079862512954e-07,
+                "acc01": 0.1254059405940594
+              }
+            },
+            "sa": {
+              "complete": 304,
+              "gained": 45,
+              "lost": 9,
+              "net_gain": 36,
+              "before": 203,
+              "after": 239
+            }
+          },
+          "scripts_only__full_skill": {
+            "id": {
+              "before": {
+                "complete": 327,
+                "nmse": 1.5016866437088546e-14,
+                "acc01": 0.9828660550458715
+              },
+              "after": {
+                "complete": 327,
+                "nmse": 1.5016866437088546e-14,
+                "acc01": 0.9806738532110092
+              },
+              "complete": 327,
+              "change": {
+                "nmse": 0.0,
+                "acc01": -0.0021922018348623507
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 108,
+                "nmse": 5.425255012970954e-09,
+                "acc01": 0.930037037037037
+              },
+              "after": {
+                "complete": 108,
+                "nmse": 4.305051540667189e-10,
+                "acc01": 0.9585555555555556
+              },
+              "complete": 108,
+              "change": {
+                "nmse": -4.994749858904235e-09,
+                "acc01": 0.02851851851851861
+              }
+            },
+            "sa": {
+              "complete": 327,
+              "gained": 14,
+              "lost": 15,
+              "net_gain": -1,
+              "before": 258,
+              "after": 257
+            }
+          },
+          "native_agent__full_skill": {
+            "id": {
+              "before": {
+                "complete": 325,
+                "nmse": 6.681642385685108e-14,
+                "acc01": 0.9002764802051119
+              },
+              "after": {
+                "complete": 325,
+                "nmse": 1.6584278692209304e-14,
+                "acc01": 0.9800521538461539
+              },
+              "complete": 325,
+              "change": {
+                "nmse": -5.0232145164641774e-14,
+                "acc01": 0.07977567364104199
+              }
+            },
+            "ood": {
+              "before": {
+                "complete": 118,
+                "nmse": 1.9676738585076472e-06,
+                "acc01": 0.7752542372881356
+              },
+              "after": {
+                "complete": 118,
+                "nmse": 3.519241586191703e-09,
+                "acc01": 0.944322033898305
+              },
+              "complete": 118,
+              "change": {
+                "nmse": -1.9641546169214557e-06,
+                "acc01": 0.16906779661016946
+              }
+            },
+            "sa": {
+              "complete": 325,
+              "gained": 48,
+              "lost": 11,
+              "net_gain": 37,
+              "before": 208,
+              "after": 245
+            }
+          }
+        }
+      }
+    }
+  }
+}
