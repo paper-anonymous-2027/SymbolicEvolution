@@ -20,6 +20,13 @@ Three ablation skill variants are bundled:
 
 ## Results
 
+![Main Results Overview](assets/results-overview.png)
+
+<p align="center">
+  <img src="assets/ablation-domain-tooling.png" width="49%" alt="Domain Tooling Ablation" />
+  <img src="assets/ablation-skill-guidelines.png" width="49%" alt="Skill Guidelines Ablation" />
+</p>
+
 LLM-SRBench (351 tasks: 129 Synth, 111 Transform, 111 Transform-Anon; `seed=26091320`, `R1-C1-L30-K1`, offline numeric equivalence):
 
 | Model | Host | Configuration | Overall SA (/351) | Synth (129) | Transform (111) | Transform-Anon (111) | Synth OOD ACC0.1 |
